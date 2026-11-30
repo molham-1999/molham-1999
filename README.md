@@ -1,6 +1,10 @@
 <h1 align="left" id="mohammed-title">👋 Hello there!</h1>
 <h3 align="left">Full-Stack Web Developer | Flutter Mobile App Developer | Linux Administrator | Security Enthusiast | Odoo Developer</h3>
 
+## 💼 My Products
+- **[Hesabiyat](https://hesabiyat.com/)** — Founder & Developer since 2019 — Cloud accounting, POS & e-invoicing
+- **[Mondabt](https://mondabt.com/)** — Founder & Developer since 2025 — Employee attendance & shift management
+
 <br>
 <h2 align="left" id="mohammed-tech">🧠 Favorite Tech Stack</h2>
 
