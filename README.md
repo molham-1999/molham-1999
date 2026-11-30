@@ -117,21 +117,20 @@
 </div>
 
 <!--START_SECTION:waka-->
-<p align="center">Updated automatically from WakaTime on 22/10/2026 17:13</p>
 
 ```all
-Total Time: 320 hrs 9 mins
+Total Time: 406 hrs 35 mins
 
-PHP                        133 hrs 31 mins       >>>>>>>>>>---------------   41.71 %
-Blade Template             73 hrs 14 mins        >>>>>>-------------------   22.87 %
-Dart                       34 hrs 54 mins        >>>----------------------   10.90 %
-Other                      14 hrs 59 mins        >------------------------   04.68 %
-JavaScript                 12 hrs 43 mins        >------------------------   03.97 %
-CSS                        8 hrs 46 mins         >------------------------   02.74 %
-Markdown                   6 hrs 54 mins         >------------------------   02.16 %
-Bash                       6 hrs 11 mins         -------------------------   01.93 %
-XML                        4 hrs 37 mins         -------------------------   01.44 %
-SQL                        3 hrs 35 mins         -------------------------   01.12 %
+PHP                        155 hrs 58 mins       >>>>>>>>>>---------------   38.36 %
+Blade Template             81 hrs 17 mins        >>>>>--------------------   20.00 %
+Dart                       36 hrs 44 mins        >>-----------------------   09.04 %
+Other                      32 hrs 41 mins        >>-----------------------   08.04 %
+JavaScript                 14 hrs 23 mins        >------------------------   03.54 %
+Markdown                   12 hrs 26 mins        >------------------------   03.06 %
+Python                     10 hrs 45 mins        >------------------------   02.64 %
+Bash                       10 hrs 36 mins        >------------------------   02.61 %
+SQL                        10 hrs 35 mins        >------------------------   02.60 %
+CSS                        9 hrs 53 mins         >------------------------   02.43 %
 ```
 
 <!--END_SECTION:waka-->
