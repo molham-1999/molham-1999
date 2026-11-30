@@ -5,9 +5,6 @@
 - **[Hesabiyat](https://hesabiyat.com/)** — Founder & Developer since 2019 — Cloud accounting, POS & e-invoicing
 - **[Mondabt](https://mondabt.com/)** — Founder & Developer since 2025 — Employee attendance & shift management
 
-## 📱 Flutter Mobile Development
-I build mobile apps with Flutter for iOS & Android.
-
 <br>
 <h2 align="left" id="mohammed-tech">🧠 Favorite Tech Stack</h2>
 
